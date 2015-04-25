@@ -20,3 +20,5 @@ temp/
 .settings
 .DS_Store
 /composer.lock
+config.bat
+node_modules
